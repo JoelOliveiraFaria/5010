@@ -1,0 +1,6 @@
+@Projeto5010_HostAddress = http://localhost:5218
+
+GET {{Projeto5010_HostAddress}}/
+Accept: application/json
+
+###
